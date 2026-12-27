@@ -1,74 +1,905 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Lekha Durge | iOS Developer</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lekha Durge — Software Engineer specializing in AI evaluation, agentic systems, machine learning and native iOS development. IIT Delhi graduate.">
+    <meta name="theme-color" content="#0b0d12">
+
+    <title>Lekha Durge | Software Engineer & AI Systems</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <!-- Header -->
-  <header class="hero">
-    <h1>Lekha Durge</h1>
-    <p class="subtitle">iOS Developer • Swift • UIKit • MVVM</p>
-    <div class="links">
-      <a href="https://github.com/lekhad25" target="_blank">GitHub</a>
-      <a href="mailto:lekha0507d@gmail.com">Email</a>
-      <a href="https://www.linkedin.com/in/lekha-durge0507/" target="_blank">LinkedIn</a>
-    </div>
-  </header>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">LD<span>.</span></a>
 
-  <!-- Projects -->
-  <section class="section">
-    <h2>Selected Projects</h2>
+            <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false" aria-controls="nav-links">
+                ☰
+            </button>
 
-    <div class="project">
-      <div>
-        <h3>Live Ride Tracker</h3>
-        <p>
-          Real-time ride tracking app with WebSockets, live location updates
-          and Apple Maps integration.
-        </p>
-        <span class="tech">Swift • UIKit • WebSockets • CoreLocation</span>
-      </div>
-      <a class="repo" href="https://github.com/lekhad25/LiveRideTracker" target="_blank">
-        View on GitHub →
-      </a>
-    </div>
+            <div class="nav-links" id="nav-links">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact" class="nav-contact">Contact ↗</a>
+            </div>
+        </nav>
+    </header>
 
-    <div class="project">
-      <div>
-        <h3>SecureVault</h3>
-        <p>
-          Encrypted document & media manager with Face ID / Touch ID protection.
-        </p>
-        <span class="tech">Swift • CryptoKit • Local Encryption</span>
-      </div>
-      <a class="repo" href="https://github.com/lekhad25/SecureVault" target="_blank">
-        View on GitHub →
-      </a>
-    </div>
+    <main>
 
-    <div class="project">
-      <div>
-        <h3>QR Scanner App</h3>
-        <p>
-          QR scanning app that syncs scanned data with backend APIs in real time.
-        </p>
-        <span class="tech">Swift • AVFoundation • REST APIs</span>
-      </div>
-      <a class="repo" href="https://github.com/lekhad25/QRScannerApp" target="_blank">
-        View on GitHub →
-      </a>
-    </div>
+        <!-- Hero -->
+        <section id="home" class="hero container">
 
-  </section>
+            <div class="hero-glow"></div>
 
-  <!-- Footer -->
-  <footer>
-    <p>© 2026 Lekha Durge</p>
-  </footer>
+            <div class="eyebrow">
+                <span class="status-dot"></span>
+                SOFTWARE ENGINEER · IIT DELHI
+            </div>
+
+            <h1>
+                Hi, I'm Lekha.<br>
+                <span class="gradient-text">
+                    I build intelligent systems.
+                </span>
+            </h1>
+
+            <p class="hero-description">
+                Software engineer working at the intersection of
+                <strong>AI evaluation, agentic systems and native iOS development.</strong>
+                From production Swift codebases to frontier coding-agent
+                benchmarks, I build software that is reliable,
+                measurable and thoughtfully engineered.
+            </p>
+
+            <div class="hero-tags">
+                <span>AI & LLM Evaluation</span>
+                <span>iOS Engineering</span>
+                <span>Machine Learning</span>
+                <span>Agentic Workflows</span>
+            </div>
+
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                    Explore my work ↗
+                </a>
+
+                <a href="resume_241226.pdf" class="btn btn-secondary"
+                    target="_blank" rel="noopener">
+                    AI Resume ↓
+                </a>
+
+                <a href="ios_resume241226.pdf" class="btn btn-secondary"
+                    target="_blank" rel="noopener">
+                    iOS Resume ↓
+                </a>
+            </div>
+
+            <div class="hero-socials">
+                <a href="https://github.com/lekhad25"
+                    target="_blank" rel="noopener">GitHub ↗</a>
+
+                <a href="https://www.linkedin.com/in/lekha-durge0507/"
+                    target="_blank" rel="noopener">LinkedIn ↗</a>
+
+                <a href="mailto:lekha0507d@gmail.com">Email ↗</a>
+            </div>
+
+        </section>
+
+        <!-- Metrics -->
+        <section class="metrics-section container">
+
+            <div class="metrics-grid">
+
+                <div class="metric">
+                    <span class="metric-value">2+</span>
+                    <span class="metric-label">Years in software engineering</span>
+                </div>
+
+                <div class="metric">
+                    <span class="metric-value">12+</span>
+                    <span class="metric-label">Production iOS applications</span>
+                </div>
+
+                <div class="metric">
+                    <span class="metric-value">92.01%</span>
+                    <span class="metric-label">ML model test macro-F1</span>
+                </div>
+
+                <div class="metric">
+                    <span class="metric-value">76%</span>
+                    <span class="metric-label">Memory usage reduction</span>
+                </div>
+
+                <div class="metric">
+                    <span class="metric-value">480+</span>
+                    <span class="metric-label">UI automation scripts</span>
+                </div>
+
+                <div class="metric">
+                    <span class="metric-value">1.0</span>
+                    <span class="metric-label">Benchmark Oracle reward</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section container">
+
+            <div class="section-label">01 / ABOUT</div>
+
+            <h2>Engineering across boundaries.</h2>
+
+            <div class="about-grid">
+
+                <div class="about-content">
+                    <p>
+                        I'm a software engineer and an Electrical Engineering
+                        graduate from the Indian Institute of Technology Delhi.
+                        My background spans production mobile applications,
+                        real-time communication systems, automated verification
+                        and AI coding-agent evaluation.
+                    </p>
+
+                    <p>
+                        I've spent over two years working with production
+                        software, solving problems involving architecture,
+                        concurrency, memory management, networking and
+                        application reliability.
+                    </p>
+
+                    <p>
+                        My current work explores how intelligent agents
+                        interact with complex codebases, how their behavior
+                        can be evaluated reproducibly, and how machine learning
+                        can be integrated into practical, privacy-conscious products.
+                    </p>
+                </div>
+
+                <div class="focus-card">
+                    <span class="mono muted">CURRENT FOCUS</span>
+
+                    <div class="focus-item">
+                        <span class="focus-number">01</span>
+                        <div>
+                            <h3>Agentic Systems</h3>
+                            <p>Tool-using agents, evaluation workflows and failure analysis.</p>
+                        </div>
+                    </div>
+
+                    <div class="focus-item">
+                        <span class="focus-number">02</span>
+                        <div>
+                            <h3>Applied Machine Learning</h3>
+                            <p>Training pipelines, NLP and on-device inference.</p>
+                        </div>
+                    </div>
+
+                    <div class="focus-item">
+                        <span class="focus-number">03</span>
+                        <div>
+                            <h3>Product Engineering</h3>
+                            <p>Scalable architectures, native applications and reliable delivery.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="section container">
+
+            <div class="section-label">02 / EXPERIENCE</div>
+            <h2>Where I've made an impact.</h2>
+
+            <div class="timeline">
+
+                <!-- AI Experience -->
+                <article class="experience-card">
+
+                    <div class="experience-top">
+                        <div>
+                            <span class="category-label ai-label">AI ENGINEERING</span>
+                            <h3>Advanced AI Trainer — Coding Domain</h3>
+                            <p class="company">DataAnnotation.tech & Invisible Technologies</p>
+                        </div>
+
+                        <span class="date">Jul 2026 — Present</span>
+                    </div>
+
+                    <ul>
+                        <li>
+                            Evaluated frontier coding agents on complex
+                            open-source repositories, assessing functional
+                            correctness, architectural quality, regression
+                            risk and debugging effectiveness.
+                        </li>
+
+                        <li>
+                            Authored reproducible SWE benchmarks and conducted
+                            multi-turn adversarial evaluations across Swift,
+                            Python, TypeScript and Rust.
+                        </li>
+
+                        <li>
+                            Produced RLHF/SFT-oriented feedback through
+                            pairwise code ranking, execution-trace analysis,
+                            technical rationales and reward-hacking analysis.
+                        </li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>LLM Evaluation</span>
+                        <span>RLHF</span>
+                        <span>SFT</span>
+                        <span>Red-Teaming</span>
+                        <span>Harbor</span>
+                        <span>Docker</span>
+                    </div>
+
+                </article>
+
+                <!-- MelpApp -->
+                <article class="experience-card">
+
+                    <div class="experience-top">
+                        <div>
+                            <span class="category-label ios-label">PRODUCT ENGINEERING</span>
+                            <h3>Mobile Applications Developer — iOS</h3>
+                            <p class="company">MelpApp</p>
+                        </div>
+
+                        <span class="date">Feb 2026 — Aug 2026</span>
+                    </div>
+
+                    <ul>
+                        <li>
+                            Optimized real-time messaging architecture and
+                            application startup through cache-first rendering,
+                            request coalescing, incremental delta synchronization
+                            and account-scoped caching.
+                        </li>
+
+                        <li>
+                            Resolved concurrency-related crashes, stale API
+                            responses and navigation race conditions; integrated
+                            Sentry and automated dSYM uploads.
+                        </li>
+
+                        <li>
+                            Developed and stabilized <strong>480+ YAML-based
+                            UI automation scripts</strong> using Maestro,
+                            establishing reusable verification workflows
+                            and deterministic assertions.
+                        </li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>Swift</span>
+                        <span>UIKit</span>
+                        <span>Concurrency</span>
+                        <span>Maestro</span>
+                        <span>Sentry</span>
+                        <span>Real-Time Messaging</span>
+                    </div>
+
+                    <a class="project-link"
+                        href="https://apps.apple.com/in/app/melp-app/id1530979290"
+                        target="_blank" rel="noopener">
+                        View on App Store ↗
+                    </a>
+
+                </article>
+
+                <!-- HBSS -->
+                <article class="experience-card">
+
+                    <div class="experience-top">
+                        <div>
+                            <span class="category-label ios-label">PRODUCT ENGINEERING</span>
+                            <h3>Software Engineer — iOS</h3>
+                            <p class="company">HBSS / Qryde</p>
+                        </div>
+
+                        <span class="date">Jul 2024 — Feb 2026</span>
+                    </div>
+
+                    <ul>
+                        <li>
+                            Owned development, maintenance and release cycles
+                            of <strong>12+ production iOS applications</strong>,
+                            scaling multi-tenant architectures and managing
+                            CI/CD and App Store deployments.
+                        </li>
+
+                        <li>
+                            Architected a modular workforce management
+                            application comprising <strong>30+ view controllers</strong>
+                            using MVVM and SOLID principles; achieved a
+                            <strong>76% reduction in memory usage</strong>
+                            through systematic profiling.
+                        </li>
+
+                        <li>
+                            Engineered real-time transportation workflows
+                            using Socket.IO, MapKit and CoreLocation,
+                            including vehicle tracking, dynamic ETAs
+                            and resilient network reconnection.
+                        </li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>Swift</span>
+                        <span>Objective-C</span>
+                        <span>MVVM</span>
+                        <span>Socket.IO</span>
+                        <span>MapKit</span>
+                        <span>CI/CD</span>
+                    </div>
+
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section container">
+
+            <div class="section-label">03 / SELECTED PROJECTS</div>
+            <h2>From ideas to engineered systems.</h2>
+
+            <p class="section-description">
+                A selection of independent projects and production
+                systems spanning AI, machine learning and mobile engineering.
+            </p>
+
+            <div class="project-filters" aria-label="Filter projects">
+                <button class="filter-btn active" data-filter="all"
+                    aria-pressed="true">All Projects</button>
+
+                <button class="filter-btn" data-filter="ai"
+                    aria-pressed="false">AI & ML</button>
+
+                <button class="filter-btn" data-filter="ios"
+                    aria-pressed="false">iOS Engineering</button>
+
+                <button class="filter-btn" data-filter="eval"
+                    aria-pressed="false">Agent Evaluation</button>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- BDGT -->
+                <article class="project-card featured" data-category="ai ios">
+
+                    <div class="project-top">
+                        <div class="project-icon purple">BD</div>
+                        <span class="project-type">INDEPENDENT PRODUCT</span>
+                    </div>
+
+                    <h3>BDGT — AI-Powered Personal Finance</h3>
+
+                    <p>
+                        An end-to-end personal finance application that
+                        transforms financial statements into structured,
+                        intelligently categorized spending insights.
+                    </p>
+
+                    <ul class="project-details">
+                        <li>Privacy-preserving, on-device transaction classification using a custom Core ML model.</li>
+                        <li>Multi-provider PDF, CSV and TSV statement ingestion with transaction deduplication and refund reconciliation.</li>
+                        <li>Hybrid classification combining ML predictions, deterministic rules and persistent user corrections.</li>
+                        <li>SwiftData-backed financial ledger and interactive spending analytics.</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>SwiftUI</span>
+                        <span>SwiftData</span>
+                        <span>Core ML</span>
+                        <span>PDFKit</span>
+                        <span>PyTorch</span>
+                    </div>
+
+                </article>
+
+                <!-- ML Classifier -->
+                <article class="project-card featured" data-category="ai">
+
+                    <div class="project-top">
+                        <div class="project-icon blue">ML</div>
+                        <span class="project-type">MACHINE LEARNING</span>
+                    </div>
+
+                    <h3>Financial Transaction Classification Engine</h3>
+
+                    <p>
+                        A custom-trained NLP classifier designed for
+                        financial transaction categorization and
+                        efficient on-device inference.
+                    </p>
+
+                    <div class="project-stats">
+                        <div>
+                            <strong>92.01%</strong>
+                            <span>Test macro-F1</span>
+                        </div>
+                        <div>
+                            <strong>5,272</strong>
+                            <span>Labeled records</span>
+                        </div>
+                        <div>
+                            <strong>11</strong>
+                            <span>Categories</span>
+                        </div>
+                    </div>
+
+                    <ul class="project-details">
+                        <li>Hybrid CNN–BiLSTM neural network architecture.</li>
+                        <li>End-to-end preprocessing, tokenization, stratified splitting and class-weighted training.</li>
+                        <li>Confidence-threshold predictions with merchant preferences and rule-based fallbacks.</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>PyTorch</span>
+                        <span>NLP</span>
+                        <span>CNN</span>
+                        <span>BiLSTM</span>
+                        <span>Core ML</span>
+                    </div>
+
+                </article>
+
+                <!-- SWE Benchmarks -->
+                <article class="project-card" data-category="ai eval">
+
+                    <div class="project-top">
+                        <div class="project-icon green">$_</div>
+                        <span class="project-type">AI EVALUATION</span>
+                    </div>
+
+                    <h3>SWE Agent Benchmark & Evaluation Toolkit</h3>
+
+                    <p>
+                        Reproducible software engineering benchmarks
+                        and evaluation infrastructure for assessing
+                        autonomous coding agents.
+                    </p>
+
+                    <div class="project-stats">
+                        <div>
+                            <strong>1.0</strong>
+                            <span>Oracle reward</span>
+                        </div>
+                        <div>
+                            <strong>0.0</strong>
+                            <span>No-Op reward</span>
+                        </div>
+                    </div>
+
+                    <ul class="project-details">
+                        <li>Concurrency-focused Swift benchmark for FIFO scheduling and exactly-once resumption.</li>
+                        <li>Pinned Docker environments, hidden regression tests and deterministic offline verifiers.</li>
+                        <li>Repository-level task authoring, reference solutions and verifier robustness analysis.</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>Harbor</span>
+                        <span>Docker</span>
+                        <span>Python</span>
+                        <span>pytest</span>
+                        <span>Linux</span>
+                    </div>
+
+                </article>
+
+                <!-- Agentic Workflows -->
+                <article class="project-card" data-category="ai eval">
+
+                    <div class="project-top">
+                        <div class="project-icon orange">AI</div>
+                        <span class="project-type">AGENTIC SYSTEMS</span>
+                    </div>
+
+                    <h3>Agentic Evaluation Workflows</h3>
+
+                    <p>
+                        Reusable engineering workflows for structured
+                        coding-agent evaluation, automated artifact
+                        collection and evidence-based comparative grading.
+                    </p>
+
+                    <ul class="project-details">
+                        <li>Automated task authoring and benchmark validation workflows.</li>
+                        <li>Single-agent and multi-agent trajectory comparisons.</li>
+                        <li>Rubric-based grading, controlled reruns and comparability checks.</li>
+                        <li>Reward-hacking risk analysis and failure-mode identification.</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>Claude Code</span>
+                        <span>Codex CLI</span>
+                        <span>Agentic Workflows</span>
+                        <span>Rubric Design</span>
+                    </div>
+
+                </article>
+
+                <!-- Melp -->
+                <article class="project-card" data-category="ios">
+
+                    <div class="project-top">
+                        <div class="project-icon pink">ME</div>
+                        <span class="project-type">PRODUCTION APPLICATION</span>
+                    </div>
+
+                    <h3>MelpApp — Enterprise Communication</h3>
+
+                    <p>
+                        Enterprise messaging and collaboration application
+                        with real-time communication and complex
+                        asynchronous data flows.
+                    </p>
+
+                    <ul class="project-details">
+                        <li>Cache-first chat rendering and incremental data synchronization.</li>
+                        <li>Concurrency debugging and production observability using Sentry.</li>
+                        <li>480+ YAML-based automation scripts and reusable sanity testing workflows.</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>Swift</span>
+                        <span>UIKit</span>
+                        <span>Maestro</span>
+                        <span>Sentry</span>
+                    </div>
+
+                    <a class="project-link"
+                        href="https://apps.apple.com/in/app/melp-app/id1530979290"
+                        target="_blank" rel="noopener">
+                        App Store ↗
+                    </a>
+
+                </article>
+
+                <!-- Workforce -->
+                <article class="project-card" data-category="ios">
+
+                    <div class="project-top">
+                        <div class="project-icon blue">WF</div>
+                        <span class="project-type">PRODUCTION APPLICATION</span>
+                    </div>
+
+                    <h3>Workforce Management System</h3>
+
+                    <p>
+                        Modular workforce management application with
+                        resilient authentication, dynamic scheduling
+                        and real-time trip synchronization.
+                    </p>
+
+                    <ul class="project-details">
+                        <li>30+ view controllers architected using MVVM and SOLID principles.</li>
+                        <li>Authentication interceptor with request queuing and automatic replay after token refresh.</li>
+                        <li>76% memory usage reduction through Instruments profiling.</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>Swift</span>
+                        <span>UIKit</span>
+                        <span>MVVM</span>
+                        <span>Socket.IO</span>
+                        <span>Instruments</span>
+                    </div>
+
+                </article>
+
+                <!-- Sacramento -->
+                <article class="project-card" data-category="ios">
+
+                    <div class="project-top">
+                        <div class="project-icon green">SC</div>
+                        <span class="project-type">PRODUCTION APPLICATION</span>
+                    </div>
+
+                    <h3>Sacramento — Qryde</h3>
+
+                    <p>
+                        White-label transportation application supporting
+                        multiple communities through a shared,
+                        configurable iOS codebase.
+                    </p>
+
+                    <ul class="project-details">
+                        <li>End-to-end booking workflows and community-specific configurations.</li>
+                        <li>Real-time vehicle tracking, route rendering and dynamic ETAs.</li>
+                        <li>Tokenized payments, Google Places and accessibility integration.</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>MapKit</span>
+                        <span>CoreLocation</span>
+                        <span>Braintree</span>
+                        <span>REST APIs</span>
+                    </div>
+
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section container">
+
+            <div class="section-label">04 / TECHNICAL EXPERTISE</div>
+            <h2>My engineering toolkit.</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <span class="skill-index">01</span>
+                    <h3>AI & Agent Evaluation</h3>
+                    <div class="tags">
+                        <span>LLM Evaluation</span>
+                        <span>RLHF / SFT</span>
+                        <span>DPO Evaluation</span>
+                        <span>Red-Teaming</span>
+                        <span>Prompt Engineering</span>
+                        <span>Reward-Hacking Analysis</span>
+                        <span>Agent Trajectories</span>
+                        <span>Rubric Design</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-index">02</span>
+                    <h3>Machine Learning & RAG</h3>
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>PyTorch</span>
+                        <span>Hugging Face</span>
+                        <span>NLP</span>
+                        <span>Core ML</span>
+                        <span>LangChain</span>
+                        <span>ChromaDB</span>
+                        <span>Embeddings</span>
+                        <span>FastAPI</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-index">03</span>
+                    <h3>Native iOS Engineering</h3>
+                    <div class="tags">
+                        <span>Swift</span>
+                        <span>Objective-C</span>
+                        <span>SwiftUI</span>
+                        <span>UIKit</span>
+                        <span>SwiftData</span>
+                        <span>Core Data</span>
+                        <span>MapKit</span>
+                        <span>PDFKit</span>
+                        <span>Instruments</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-index">04</span>
+                    <h3>Architecture & Networking</h3>
+                    <div class="tags">
+                        <span>MVVM</span>
+                        <span>MVC</span>
+                        <span>SOLID</span>
+                        <span>REST APIs</span>
+                        <span>Socket.IO</span>
+                        <span>WebSockets</span>
+                        <span>Concurrency</span>
+                        <span>WebRTC</span>
+                        <span>Authentication</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-index">05</span>
+                    <h3>Evaluation Infrastructure</h3>
+                    <div class="tags">
+                        <span>Harbor</span>
+                        <span>Terminal-Bench</span>
+                        <span>Docker</span>
+                        <span>pytest</span>
+                        <span>Linux</span>
+                        <span>Dev Containers</span>
+                        <span>Claude Code</span>
+                        <span>Codex CLI</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-index">06</span>
+                    <h3>Testing & Delivery</h3>
+                    <div class="tags">
+                        <span>Maestro</span>
+                        <span>YAML</span>
+                        <span>Sentry</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>CI/CD</span>
+                        <span>TestFlight</span>
+                        <span>App Store</span>
+                        <span>SPM</span>
+                        <span>CocoaPods</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="section container">
+
+            <div class="section-label">05 / EDUCATION</div>
+            <h2>Where it started.</h2>
+
+            <div class="education-card">
+
+                <div class="education-icon">IIT</div>
+
+                <div class="education-info">
+                    <h3>Indian Institute of Technology Delhi</h3>
+                    <p>B.Tech — Electrical Engineering</p>
+                    <span class="date">2020 — 2024</span>
+
+                    <p class="education-extra">
+                        Hospitality Coordinator, Tryst —
+                        IIT Delhi Technical Festival (2022–2023).
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section container">
+
+            <div class="contact-card">
+
+                <div class="section-label">06 / CONTACT</div>
+
+                <h2>Let's build something meaningful.</h2>
+
+                <p>
+                    Interested in software engineering, AI systems,
+                    coding-agent evaluation or native product development?
+                    I'd love to connect.
+                </p>
+
+                <a href="mailto:lekha0507d@gmail.com" class="contact-email">
+                    lekha0507d@gmail.com ↗
+                </a>
+
+                <div class="contact-actions">
+                    <a href="https://github.com/lekhad25"
+                        target="_blank" rel="noopener"
+                        class="btn btn-secondary">GitHub ↗</a>
+
+                    <a href="https://www.linkedin.com/in/lekha-durge0507/"
+                        target="_blank" rel="noopener"
+                        class="btn btn-secondary">LinkedIn ↗</a>
+
+                    <a href="resume_241226.pdf"
+                        target="_blank" rel="noopener"
+                        class="btn btn-secondary">AI Resume ↓</a>
+
+                    <a href="ios_resume241226.pdf"
+                        target="_blank" rel="noopener"
+                        class="btn btn-secondary">iOS Resume ↓</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer container">
+        <span>© <span id="year"></span> Lekha Durge</span>
+        <span>Designed with intention. Built with code.</span>
+        <a href="#home">Back to top ↑</a>
+    </footer>
+
+    <script>
+        // Dynamic copyright year
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+        // Project filtering
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const projects = document.querySelectorAll(".project-card");
+
+        filterButtons.forEach(button => {
+            button.addEventListener("click", () => {
+                filterButtons.forEach(btn => {
+                    btn.classList.remove("active");
+                    btn.setAttribute("aria-pressed", "false");
+                });
+
+                button.classList.add("active");
+                button.setAttribute("aria-pressed", "true");
+
+                const filter = button.dataset.filter;
+
+                projects.forEach(project => {
+                    const categories = project.dataset.category.split(" ");
+
+                    project.hidden = !(
+                        filter === "all" ||
+                        categories.includes(filter)
+                    );
+                });
+            });
+        });
+
+        // Mobile navigation
+        const menuToggle = document.querySelector(".menu-toggle");
+        const navLinks = document.querySelector(".nav-links");
+
+        menuToggle.addEventListener("click", () => {
+            const isOpen = navLinks.classList.toggle("open");
+
+            menuToggle.setAttribute(
+                "aria-expanded",
+                String(isOpen)
+            );
+
+            menuToggle.textContent = isOpen ? "✕" : "☰";
+        });
+
+        navLinks.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", () => {
+                navLinks.classList.remove("open");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.textContent = "☰";
+            });
+        });
+
+        // Highlight current navigation section
+        if ("IntersectionObserver" in window) {
+            const sections = document.querySelectorAll("main section[id]");
+            const navigationLinks = document.querySelectorAll(".nav-links a");
+
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        navigationLinks.forEach(link => {
+                            link.classList.toggle(
+                                "current",
+                                link.getAttribute("href") ===
+                                "#" + entry.target.id
+                            );
+                        });
+                    }
+                });
+            }, {
+                rootMargin: "-20% 0px -60% 0px"
+            });
+
+            sections.forEach(section => observer.observe(section));
+        }
+    </script>
 
 </body>
 </html>
